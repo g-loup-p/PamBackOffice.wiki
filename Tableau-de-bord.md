@@ -9,7 +9,7 @@ Top-bar de l'application:
 
 Tableau de bord:
 * Le bouton lancer permet de démarrer le mode automatique du programme.
-Une fois ce mode activé, le programme va télécharger les nouveaux médias détectés grâce aux fichiers XML ou au chaînes YouTube suivies.
-Si vous choisissez d'arrêter le programme lorsqu'il est entrain de processer des médias, il va alors finir d'exécuter sa tâche puis s'arrêter (il reprendra les tâches restantes au prochain démarrage)
+ Une fois ce mode activé, le programme va télécharger les nouveaux médias détectés grâce aux fichiers XML ou au chaînes YouTube suivies.
+ Si vous choisissez d'arrêter le programme lorsqu'il est entrain de processer des médias, il va alors finir d'exécuter sa tâche puis s'arrêter (il reprendra les tâches restantes au prochain démarrage)
 _Il est possible de télécharger un média a partir d'une URL sans avoir a démarrer le mode automatique, ces fonctionnalités sont indépendantes_
 
