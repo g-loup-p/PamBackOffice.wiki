@@ -1,0 +1,8 @@
+# Paramètres:
+
+<img width="853" height="500" alt="image" src="https://github.com/user-attachments/assets/ff51c693-8b57-4dfa-914f-3561d5951074" />
+
+**Page paramètres:**
+* Le bouton en face du titre de la page vous permet d'ouvrir le fichier de config du programme (config.json) qui se trouve dans le dossier de celui-ci. 
+
+* En dessous vous avez les différents champs de configurations:
