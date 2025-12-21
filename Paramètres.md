@@ -6,3 +6,6 @@
 * Le bouton en face du titre de la page vous permet d'ouvrir le fichier de config du programme (config.json) qui se trouve dans le dossier de celui-ci. 
 
 * En dessous vous avez les différents champs de configurations:
+   *Fréquence de vérification: fréquence a laquelle le programme en mode "Automatique" va aller vérifier si de nouvelles vidéos des chaînes suivies ou XML sont disponibles.
+   *
+
